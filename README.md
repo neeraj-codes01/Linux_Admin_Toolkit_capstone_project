@@ -1,16 +1,21 @@
-🐧 Linux System Administration & Automation Toolkit
+# 🐧 Linux System Administration & Automation Toolkit
 
-Project Information
+### An Interactive Linux Administration Project
 
-Detail| Information
-Project Title| Linux System Administration & Automation Toolkit
-Student Name| Neeraj
-Roll Number| 2601940018
-Course| MCA – Semester I
-Subject| Linux System Administration & Automation
-Subject Code| SECSE002
-Academic Year| 2026–27
-University| K.R. Mangalam University
+---
+
+## 👨‍🎓 Project Information
+
+| Detail | Information |
+|---|---|
+| **Project Title** | Linux System Administration & Automation Toolkit |
+| **Student Name** | Neeraj |
+| **Roll Number** | 2601940018 |
+| **Course** | MCA – Semester I |
+| **Subject** | Linux System Administration & Automation |
+| **Subject Code** | SECSE002 |
+| **Academic Year** | 2026–27 |
+| **University** | K.R. Mangalam University |
 
 ---
 
