@@ -1,0 +1,6 @@
+INFO: System started
+WARNING: Disk usage is increasing
+ERROR: Failed login attempt
+INFO: Backup completed
+WARNING: Memory usage is high
+ERROR: Service connection failed

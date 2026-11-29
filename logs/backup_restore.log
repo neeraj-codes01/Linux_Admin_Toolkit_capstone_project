@@ -1,0 +1,4 @@
+2026-11-29 12:10:53 | BACKUP SUCCESS - /home/neeraj/Linux_Admin_Toolkit/backups/StudentFiles_20261129_121053.tar.gz
+2026-11-29 12:11:28 | RESTORE SUCCESS - /home/neeraj/Linux_Admin_Toolkit/backups/StudentFiles_20261129_121053.tar.gz -> /home/neeraj/Linux_Admin_Toolkit/restored/StudentFiles_restored_20261129_121128
+2026-11-29 14:06:35 | BACKUP SUCCESS - /home/neeraj/Linux_Admin_Toolkit/backups/StudentFiles_20261129_140635.tar.gz
+2026-11-29 14:09:14 | RESTORE SUCCESS - /home/neeraj/Linux_Admin_Toolkit/backups/StudentFiles_20261129_121053.tar.gz -> /home/neeraj/Linux_Admin_Toolkit/restored/StudentFiles_restored_20261129_140914

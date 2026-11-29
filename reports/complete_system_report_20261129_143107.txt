@@ -1,0 +1,83 @@
+==========================================
+ LINUX ADMINISTRATION TOOLKIT
+ COMPLETE SYSTEM REPORT
+==========================================
+Generated on: Sun Nov 29 14:31:07 UTC 2026
+
+========== SYSTEM INFORMATION ==========
+LAPTOP-O2KA6Q7V
+Linux LAPTOP-O2KA6Q7V 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 GNU/Linux
+ 14:31:07 up  3:06,  1 user,  load average: 0.13, 0.08, 0.07
+
+========== CPU INFORMATION ==========
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 5 5600H with Radeon Graphics
+CPU family:                              25
+Model:                                   80
+
+========== MEMORY INFORMATION ==========
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       1.3Gi       1.9Gi       3.6Mi       374Mi       2.2Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+========== DISK INFORMATION ==========
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.8G     0  1.8G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            1.8G  4.0K  1.8G   1% /mnt/wsl
+drivers         203G  140G   63G  70% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.7G  953G   1% /
+none            1.8G   64K  1.8G   1% /mnt/wslg
+none            1.8G     0  1.8G   0% /usr/lib/wsl/lib
+rootfs          1.8G  2.8M  1.8G   1% /init
+none            1.8G  544K  1.8G   1% /run
+none            1.8G     0  1.8G   0% /run/lock
+none            1.8G     0  1.8G   0% /run/shm
+none            1.8G  100K  1.8G   1% /mnt/wslg/versions.txt
+none            1.8G  100K  1.8G   1% /mnt/wslg/doc
+C:\             203G  140G   63G  70% /mnt/c
+D:\             274G   21G  254G   8% /mnt/d
+tmpfs           1.8G  8.0K  1.8G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           359M   12K  359M   1% /run/user/1000
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+
+========== TOP 10 PROCESSES ==========
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+neeraj      7028  2.9 14.4 18978696 530236 pts/0 SNl+ 12:34   3:25 /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node --dns-result-order=ipv4first /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=true
+neeraj      6952  0.3  3.4 1765984 128244 pts/0  Sl+  12:34   0:24 /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/out/server-main.js --host=127.0.0.1 --port=0 --connection-token=1470080818-1643930313-1173548555-1162854016 --use-host-proxy --without-browser-env-var --disable-websocket-compression --accept-server-license-terms --telemetry-level=all
+neeraj      7105  0.2  2.3 1537336 86404 pts/0   Sl+  12:34   0:19 /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/out/bootstrap-fork --type=ptyHost --logsPath /home/neeraj/.vscode-server/data/logs/20261129T120127
+neeraj      7016  0.1  4.5 18565560 165240 pts/0 Sl+  12:34   0:11 /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/out/bootstrap-fork --type=agentHost --logsPath /home/neeraj/.vscode-server/data/logs/20261129T120127 --user-data-dir /home/neeraj/.vscode-server/data --telemetry-level all
+root         974  0.1  0.0   3200  1260 ?        S    12:23   0:09 /init
+root           1  0.1  0.4  24628 15108 ?        Ss   12:20   0:09 /usr/lib/systemd/systemd --system --deserialize=10
+neeraj     19200  0.0  1.6 1409952 60848 pts/3   Ssl+ 13:35   0:02 /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node -e const net = require('net'); process.stdin.pause(); const client = net.createConnection({ host: '127.0.0.1', port: 35363 }, () => { client.pipe(process.stdout); process.stdin.pipe(client); }); client.on('close', function (hadError) { console.error(hadError ? 'Remote close with error' : 'Remote close'); process.exit(hadError ? 1 : 0); }); client.on('error', function (err) { process.stderr.write(err && (err.stack || err.message) || String(err)); });
+neeraj     19191  0.0  1.6 1410324 59540 pts/2   Ssl+ 13:35   0:01 /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node -e const net = require('net'); process.stdin.pause(); const client = net.createConnection({ host: '127.0.0.1', port: 35363 }, () => { client.pipe(process.stdout); process.stdin.pipe(client); }); client.on('close', function (hadError) { console.error(hadError ? 'Remote close with error' : 'Remote close'); process.exit(hadError ? 1 : 0); }); client.on('error', function (err) { process.stderr.write(err && (err.stack || err.message) || String(err)); });
+neeraj      6988  0.0  1.6 1663268 61704 pts/0   Sl+  12:34   0:03 /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node /home/neeraj/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/out/bootstrap-fork --type=fileWatcher
+root        4413  0.0  0.2  34264 10072 ?        Ss   12:28   0:02 /usr/lib/systemd/systemd-udevd
+
+========== PROJECT REPORTS ==========
+total 44K
+-rw-r--r-- 1 neeraj hp 5.7K Nov 29 14:31 complete_system_report_20261129_143107.txt
+-rw-r--r-- 1 neeraj hp  588 Nov 29 12:48 log_report_20261129_124827.txt
+-rw-r--r-- 1 neeraj hp  588 Nov 29 14:12 log_report_20261129_141228.txt
+-rw-r--r-- 1 neeraj hp  111 Nov 29 13:50 maintenance_20261129_135005.txt
+-rw-r--r-- 1 neeraj hp  192 Nov 29 13:51 maintenance_20261129_135129.txt
+-rw-r--r-- 1 neeraj hp  147 Nov 29 13:52 maintenance_20261129_135242.txt
+-rw-r--r-- 1 neeraj hp  333 Nov 29 14:18 maintenance_20261129_141658.txt
+-rw-r--r-- 1 neeraj hp  286 Nov 29 14:22 maintenance_20261129_142104.txt
+-rw-r--r-- 1 neeraj hp 1012 Nov 29 13:41 system_analysis_20261129_134055.txt
+-rw-r--r-- 1 neeraj hp 1.1K Nov 29 14:16 system_analysis_20261129_141301.txt
+
+========== PROJECT LOGS ==========
+total 12K
+-rw-r--r-- 1 neeraj hp 632 Nov 29 14:09 backup_restore.log
+-rw-r--r-- 1 neeraj hp 281 Nov 29 13:52 log_archive_20261129_135244.tar.gz
+-rw-r--r-- 1 neeraj hp 307 Nov 29 14:22 log_archive_20261129_142225.tar.gz
+
+========== END OF REPORT ==========

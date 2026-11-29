@@ -1,0 +1,26 @@
+LINUX SYSTEM ANALYSIS REPORT
+Generated: Sun Nov 29 13:41:01 UTC 2026
+
+TOP 5 CPU-CONSUMING PROCESSES:
+    PID USER     COMMAND         %CPU %MEM
+   7028 neeraj   MainThread       3.3 14.1
+   6952 neeraj   MainThread       0.4  3.4
+   7105 neeraj   MainThread       0.3  2.2
+   7016 neeraj   MainThread       0.2  4.4
+    974 root     Relay(979)       0.2  0.0
+
+DISK UTILIZATION:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.7G  953G   1% /
+
+LARGEST PROJECT ITEMS:
+100K	/home/neeraj/Linux_Admin_Toolkit
+28K	/home/neeraj/Linux_Admin_Toolkit/sample_data
+20K	/home/neeraj/Linux_Admin_Toolkit/restored
+16K	/home/neeraj/Linux_Admin_Toolkit/sample_data/StudentFiles
+16K	/home/neeraj/Linux_Admin_Toolkit/restored/StudentFiles_restored_20261129_121128
+12K	/home/neeraj/Linux_Admin_Toolkit/reports
+8.0K	/home/neeraj/Linux_Admin_Toolkit/logs
+8.0K	/home/neeraj/Linux_Admin_Toolkit/backups
+8.0K	/home/neeraj/Linux_Admin_Toolkit/backup.sh
+4.0K	/home/neeraj/Linux_Admin_Toolkit/sample_data/temp_demo
